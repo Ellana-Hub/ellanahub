@@ -1,0 +1,97 @@
+Ellana Hub Website
+· html
+<!DOCTYPE html>
+</div>
+
+
+</div>
+</section>
+
+
+<section id="order">
+<h2>Place a Service Order</h2>
+
+
+<form onsubmit="sendToWhatsApp(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+
+
+<select id="service">
+<option>Data Entry</option>
+<option>Data Cleaning</option>
+<option>Marketing Promotion</option>
+<option>Logistics Delivery</option>
+</select>
+
+
+<textarea id="details" placeholder="Describe your request"></textarea>
+
+
+<button type="submit">Submit Order</button>
+</form>
+
+
+</section>
+
+
+<section id="music">
+<h2>Music & Media</h2>
+<div class="music">
+<a href="#">Listen on YouTube</a>
+<a href="#">Listen on Audiomack</a>
+<a href="#">Listen on Spotify</a>
+<a href="#">Follow on Facebook</a>
+</div>
+</section>
+
+
+<section id="payment">
+<h2>Payment Options</h2>
+<div class="dashboard">
+<p><strong>Nigeria:</strong> Bank Transfer</p>
+<p>Account Name: Ellana Hub</p>
+<p>Bank: (Add your bank)</p>
+<p>Account Number: (Add your account number)</p>
+
+
+<p style="margin-top:15px"><strong>International Clients:</strong> Pay via Grey (USD)</p>
+
+
+<p style="margin-top:15px"><strong>eBooks:</strong> Secure purchase through Selar</p>
+</div>
+</section>
+
+
+<section id="contact">
+<h2>Contact</h2>
+<p><strong>Phone:</strong> 08086684503</p>
+<p><strong>Email:</strong> nathanielnwankwo4@gmail.com</p>
+</section>
+
+
+<footer>
+<p>© 2026 Ellana Hub | Digital Business Hub</p>
+</footer>
+
+
+<script>
+function sendToWhatsApp(e){
+ e.preventDefault();
+ var name=document.getElementById('name').value;
+ var service=document.getElementById('service').value;
+ var details=document.getElementById('details').value;
+
+
+ var message=`New Order%0AName: ${name}%0AService: ${service}%0ADetails: ${details}`;
+
+
+ window.open(`https://wa.me/2348086684503?text=${message}`,'_blank');
+}
+</script>
+
+
+</body>
+</html>
+
+
+
